@@ -2,7 +2,7 @@
 
 ### 9/20:
 * Researched ransomware python script concepts
-* Researched asymetric encryption concepts for python
+* Researched asymmetric encryption concepts for python
 
 ### 9/27: 
 * Worked on creating python code for ransomware script and key generation.
